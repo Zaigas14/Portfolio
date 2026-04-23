@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dominic De Asis | Virtual Assistant — E-commerce Tech Support</title>
+    <meta name="description"
+        content="Hi, I'm Dominic M. De Asis — a Virtual Assistant specializing in e-commerce technical support. I help online store owners keep their businesses running smoothly.">
+    <link rel="stylesheet" href="style.css?v=dune4">
+</head>
+
+<body>
+
+    <!-- SAND PARTICLES -->
+    <canvas id="sandCanvas"></canvas>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <a href="#" class="nav-logo">Dominic</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#about" onclick="closeNav()">About</a></li>
+            <li><a href="#services" onclick="closeNav()">Services</a></li>
+            <li><a href="#skills" onclick="closeNav()">Skills</a></li>
+            <li><a href="#why" onclick="closeNav()">Why Me</a></li>
+            <li><a href="#contact" onclick="closeNav()">Contact</a></li>
+        </ul>
+        <a href="#contact" class="nav-cta">Work With Me</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-orb"></div>
+        <div class="hero-bg-orb"></div>
+        <div class="hero-bg-orb"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-badge"><span class="dot"></span> Available for Hire</div>
+                <h1 class="hero-title">
+                    Your E-commerce Store,<br><span class="gradient">Running Smoothly</span>
+                </h1>
+                <p class="hero-desc">I help online store owners keep their businesses running smoothly by handling the
+                    technical side of operations — from store maintenance and troubleshooting to product listing
+                    management.</p>
+                <div class="hero-buttons">
+                    <a href="#services" class="btn-primary">View My Services</a>
+                    <a href="#contact" class="btn-outline">Hire Me</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="hero-image-container">
+                    <img src="Profile_perfect.png" alt="Dominic De Asis">
+                    <div class="hero-floating-card">
+                        <span class="card-icon">🛒</span> E-commerce
+                    </div>
+                    <div class="hero-floating-card">
+                        <span class="card-icon">⚙️</span> Tech Support
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIVIDER -->
+    <div class="ornate-divider">
+        <div class="line"></div><div class="diamond"></div><div class="diamond"></div><div class="diamond"></div><div class="line"></div>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="section-header reveal">
+            <span class="section-label">About Me</span>
+            <h2 class="section-title">Keeping Your Store Running</h2>
+        </div>
+        <div class="about-grid">
+            <div class="about-image-wrapper reveal">
+                <div class="about-image">
+                    <img src="Profile_perfect.png" alt="Dominic De Asis">
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Dedication</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-label">Support</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">Fast</div>
+                        <div class="stat-label">Response</div>
+                    </div>
+                </div>
+            </div>
+            <div class="about-content reveal">
+                <h3>Hi, I'm Dominic M. De Asis</h3>
+                <p>A Virtual Assistant specializing in e-commerce technical support. I help online store owners keep
+                    their businesses running smoothly by handling the technical side of operations.</p>
+                <p>From store maintenance and troubleshooting issues to managing product listings and ensuring
+                    everything works efficiently, I focus on keeping your store reliable and organized. I understand how
+                    important it is to minimize downtime and provide a seamless experience for your customers.</p>
+                <p>That's why I work behind the scenes to resolve problems quickly, optimize workflows, and support
+                    daily operations. Whether it's fixing errors, updating products, or maintaining your store's
+                    performance — I'm here to make your business run more efficiently so you can focus on growing your
+                    brand.</p>
+                <div class="about-tags">
+                    <span class="about-tag">Problem Solver</span>
+                    <span class="about-tag">Detail-Oriented</span>
+                    <span class="about-tag">Fast Responder</span>
+                    <span class="about-tag">Reliable</span>
+                    <span class="about-tag">Customer-First</span>
+                    <span class="about-tag">Self-Starter</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIVIDER -->
+    <div class="ornate-divider">
+        <div class="line"></div><div class="diamond"></div><div class="diamond"></div><div class="diamond"></div><div class="line"></div>
+    </div>
+
+    <!-- SERVICES -->
+    <section id="services">
+        <div class="section-header reveal">
+            <span class="section-label">What I Do</span>
+            <h2 class="section-title">My Services</h2>
+            <p class="section-desc">E-commerce support solutions to keep your online store running at its best</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card reveal">
+                <div class="service-icon">🛒</div>
+                <h3>Store Management</h3>
+                <p>Product listing, inventory updates, order processing, and catalog organization to keep your store
+                    accurate and up to date at all times.</p>
+                <div class="service-tags">
+                    <span>Product Listings</span><span>Inventory</span><span>Orders</span><span>Catalog</span>
+                </div>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon">🔧</div>
+                <h3>Technical Troubleshooting</h3>
+                <p>Diagnosing and resolving store issues — broken links, plugin conflicts, checkout errors, and platform
+                    glitches — to minimize downtime.</p>
+                <div class="service-tags">
+                    <span>Bug Fixes</span><span>Error Resolution</span><span>Plugin Issues</span><span>Uptime</span>
+                </div>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon">💬</div>
+                <h3>Customer Support</h3>
+                <p>Handling customer inquiries, managing tickets, processing returns and refunds, and ensuring a smooth
+                    experience for every buyer.</p>
+                <div class="service-tags">
+                    <span>Email Support</span><span>Live Chat</span><span>Returns</span><span>Tickets</span>
+                </div>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon">📊</div>
+                <h3>Data & Reporting</h3>
+                <p>Sales tracking, inventory reports, competitor research, and spreadsheet management to help you make
+                    informed business decisions.</p>
+                <div class="service-tags">
+                    <span>Reports</span><span>Data Entry</span><span>Research</span><span>Analytics</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIVIDER -->
+    <div class="ornate-divider">
+        <div class="line"></div><div class="diamond"></div><div class="diamond"></div><div class="diamond"></div><div class="line"></div>
+    </div>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <div class="section-header reveal">
+            <span class="section-label">Expertise</span>
+            <h2 class="section-title">Skills & Tools</h2>
+            <p class="section-desc">Platforms and tools I use to support your e-commerce operations</p>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-category reveal">
+                <div class="skill-category-title"><span class="cat-icon">🛍️</span> E-commerce Platforms</div>
+                <div class="skill-list">
+                    <div class="skill-item"><span class="skill-dot"></span>Shopify</div>
+                    <div class="skill-item"><span class="skill-dot"></span>WooCommerce</div>
+                    <div class="skill-item"><span class="skill-dot"></span>Amazon Seller Central</div>
+                    <div class="skill-item"><span class="skill-dot"></span>eBay</div>
+                    <div class="skill-item"><span class="skill-dot"></span>Lazada</div>
+                </div>
+            </div>
+            <div class="skill-category reveal">
+                <div class="skill-category-title"><span class="cat-icon">🔧</span> Technical Skills</div>
+                <div class="skill-list">
+                    <div class="skill-item"><span class="skill-dot"></span>Store Troubleshooting</div>
+                    <div class="skill-item"><span class="skill-dot"></span>Basic HTML / CSS</div>
+                    <div class="skill-item"><span class="skill-dot"></span>Plugin & App Management</div>
+                    <div class="skill-item"><span class="skill-dot"></span>Payment Gateway Setup</div>
+                    <div class="skill-item"><span class="skill-dot"></span>DNS & Domain Basics</div>
+                </div>
+            </div>
+            <div class="skill-category reveal">
+                <div class="skill-category-title"><span class="cat-icon">💼</span> Productivity Tools</div>
+                <div class="skill-list">
+                    <div class="skill-item"><span class="skill-dot"></span>Google Workspace</div>
+                    <div class="skill-item"><span class="skill-dot"></span>Microsoft Excel</div>
+                    <div class="skill-item"><span class="skill-dot"></span>Canva</div>
+                    <div class="skill-item"><span class="skill-dot"></span>Trello / Asana</div>
+                    <div class="skill-item"><span class="skill-dot"></span>Slack / Zoom</div>
+                </div>
+            </div>
+            <div class="skill-category reveal">
+                <div class="skill-category-title"><span class="cat-icon">🤝</span> Customer Support</div>
+                <div class="skill-list">
+                    <div class="skill-item"><span class="skill-dot"></span>Email & Ticket Handling</div>
+                    <div class="skill-item"><span class="skill-dot"></span>Live Chat Support</div>
+                    <div class="skill-item"><span class="skill-dot"></span>Returns & Refunds</div>
+                    <div class="skill-item"><span class="skill-dot"></span>Order Tracking</div>
+                    <div class="skill-item"><span class="skill-dot"></span>Review Management</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIVIDER -->
+    <div class="ornate-divider">
+        <div class="line"></div><div class="diamond"></div><div class="diamond"></div><div class="diamond"></div><div class="line"></div>
+    </div>
+
+    <!-- WHY CHOOSE ME -->
+    <section id="why">
+        <div class="section-header reveal">
+            <span class="section-label">Why Choose Me</span>
+            <h2 class="section-title">What Sets Me Apart</h2>
+        </div>
+        <div class="why-grid">
+            <div class="why-card reveal">
+                <div class="why-icon">⚡</div>
+                <h3>Fast Response</h3>
+                <p>Issues don't wait — and neither do I. Quick turnaround to keep your store running.</p>
+            </div>
+            <div class="why-card reveal">
+                <div class="why-icon">🔒</div>
+                <h3>Reliable & Trustworthy</h3>
+                <p>Your store data and operations are handled with care, confidentiality, and professionalism.</p>
+            </div>
+            <div class="why-card reveal">
+                <div class="why-icon">🌍</div>
+                <h3>Multi-Platform</h3>
+                <p>Experienced across Shopify, WooCommerce, Amazon, and more — wherever your store lives.</p>
+            </div>
+            <div class="why-card reveal">
+                <div class="why-icon">📈</div>
+                <h3>Growth-Focused</h3>
+                <p>I don't just maintain — I help optimize your workflow so your business can scale.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIVIDER -->
+    <div class="ornate-divider">
+        <div class="line"></div><div class="diamond"></div><div class="diamond"></div><div class="diamond"></div><div class="line"></div>
+    </div>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="section-header reveal">
+            <span class="section-label">Get In Touch</span>
+            <h2 class="section-title">Let's Work Together</h2>
+            <p class="section-desc">Looking for dependable support for your e-commerce store? I'm ready to help.</p>
+        </div>
+        <div class="contact-wrapper">
+            <div class="contact-grid reveal">
+                <a href="mailto:dominicmdeasis4@gmail.com" class="contact-card">
+                    <div class="contact-card-icon">✉️</div>
+                    <div class="contact-card-info">
+                        <h4>Email</h4>
+                        <p>dominicmdeasis4@gmail.com</p>
+                    </div>
+                </a>
+                <a href="#" class="contact-card">
+                    <div class="contact-card-icon">📍</div>
+                    <div class="contact-card-info">
+                        <h4>Location</h4>
+                        <p>Available Remotely</p>
+                    </div>
+                </a>
+            </div>
+            <form class="contact-form reveal" onsubmit="handleSubmit(event)">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" placeholder="john@example.com" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="store-url">Store URL (optional)</label>
+                    <input type="text" id="store-url" placeholder="https://yourstore.com">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" placeholder="Tell me about your store and how I can help..."
+                        required></textarea>
+                </div>
+                <button type="submit" class="form-submit" id="submitBtn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="ornate-divider" style="margin-bottom: 24px;">
+            <div class="line"></div><div class="diamond"></div><div class="diamond"></div><div class="diamond"></div><div class="line"></div>
+        </div>
+        <p>&copy; 2026 Dominic M. De Asis — All Rights Reserved</p>
+        <div class="footer-links">
+            <a href="#hero">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
